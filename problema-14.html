@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" crossorigin="anonymous">
+    <title>Problema numero 14</title>
+</head>
+<body>
+    <header class="text-center">
+        <nav class="mt-4">
+            <a href="index.html" class="btn btn-secondary">Regresar</a>
+        </nav>
+        <h1>Problema No.14</h1>
+        <p>Introducir un texto, por medio de un formulario, y mostrar la cantidad de vocales que posee (vocales y total).</p>
+    </header>
+    <main class="container text-center border mt-4">
+        <form action="" class="p-3" id="formulario">
+            <label for="txtTexto" class="form-label">Texto</label>
+            <input type="text" name="txtTexto" id="txtTexto" class="form-control" required>
+
+            <br>
+            <button type="submit" class="form-control btn btn-secondary" id="btnVer">Contar Vocales</button>
+        </form>
+        
+        <table class="table table-striped border mt-4">
+            <thead>
+                <tr>
+                    <th>Vocal</th>
+                    <th>Cantidad</th>
+                </tr>
+            </thead>
+            <tbody id="tbody">
+  
+            </tbody>
+            <tfoot>
+                <tr>
+                    <th>Total de Vocales</th>
+                    <th id="totalVocales">0</th>
+                </tr>
+            </tfoot>
+        </table>
+        <br>
+    </main>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+    <script src="js/solucion-14.js"></script>
+</body>
+</html>
